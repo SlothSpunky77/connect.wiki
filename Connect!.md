@@ -1,4 +1,4 @@
-Welcome to the data structures C project wiki!    
+Welcome to the data structures C project showcase!    
 
 Game initialization page:    
 
