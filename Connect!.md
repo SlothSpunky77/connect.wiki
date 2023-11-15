@@ -1,6 +1,7 @@
 Welcome to the data structures C project showcase!     
-Compile using: 
-`gcc -o gtk gtk.c $(pkg-config --cflags --libs gtk+-3.0)`
+Compile using:     
+`gcc -o gtk gtk_final.c $(pkg-config --cflags --libs gtk+-3.0)`     
+`./gtk`
 
 Game initialization page:    
 
